@@ -1,0 +1,8 @@
+Resources:
+  MyS3Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: sanjay2026-new-bucket-12345
+      AccessControl: Private
+      VersioningConfiguration:
+        Status: Enabled
